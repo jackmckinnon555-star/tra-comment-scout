@@ -1,0 +1,8 @@
+node_modules
+dist
+out
+.env
+.env.local
+.netlify
+web/public/latest-scan.json
+*.log

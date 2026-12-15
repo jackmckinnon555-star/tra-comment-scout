@@ -1,0 +1,24 @@
+{
+  "name": "tra-comment-scout",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Surfaces YouTube comments showing investment interest in Track Record Assets.",
+  "workspaces": [
+    "web",
+    "worker",
+    "netlify/functions",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "netlify dev",
+    "dev:web": "npm --workspace web run dev",
+    "build": "npm --workspace web run build",
+    "worker:local-scan": "npm --workspace worker run local-scan",
+    "worker:test-filter": "npm --workspace worker run test-filter",
+    "typecheck": "tsc -b"
+  },
+  "devDependencies": {
+    "netlify-cli": "^25.3.0",
+    "typescript": "^5.6.2"
+  }
+}

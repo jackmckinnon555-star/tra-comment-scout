@@ -1,0 +1,16 @@
+[build]
+  base = "."
+  command = "npm --workspace web run build"
+  publish = "web/dist"
+  functions = "netlify/functions"
+
+[dev]
+  command = "npm --workspace web run dev"
+  targetPort = 5173
+  port = 8888
+  publish = "web/dist"
+  functionsPort = 8889
+
+[functions]
+  node_bundler = "esbuild"
+  directory = "netlify/functions"
